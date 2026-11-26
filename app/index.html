@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Japan in Numbers — a national statistics atlas: population, economy, labour, prices, trade, health, education, environment and all 47 prefectures, from official statistics.">
+<title>Japan in Numbers — National Statistics Atlas</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">JP</span><span class="brand-text"><strong>Japan in Numbers</strong><em>National Statistics Atlas</em></span></a>
+    <div class="search">
+      <label class="visually-hidden" for="search">Search indicators</label>
+      <input type="search" id="search" placeholder="Search indicators — try “inflation”…" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+  <nav class="nav" aria-label="Topics">
+    <a href="#/">Overview</a>
+    <a href="#/economy">Economy</a>
+    <a href="#/population">Population</a>
+    <a href="#/labour">Labour</a>
+    <a href="#/prices">Prices</a>
+    <a href="#/trade">Trade</a>
+    <a href="#/health">Health</a>
+    <a href="#/education">Education</a>
+    <a href="#/environment">Environment</a>
+    <a href="#/regions">Regions</a>
+    <a href="#/sources">Sources</a>
+  </nav>
+</header>
+<main id="app" class="page"></main>
+<footer class="site-footer">
+  <p><strong>Japan in Numbers</strong> — an independent national statistics atlas.
+  All figures are published official statistics; each page names its source and reference year.
+  See <a href="#/sources">Sources &amp; method</a>.</p>
+  <p class="fine">Not affiliated with any government body. Built as a static site: no network requests, no tracking.</p>
+</footer>
+</body>
+</html>
